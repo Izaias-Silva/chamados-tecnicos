@@ -1,5 +1,4 @@
 ---
----
 name: Problema
 about: Reportar um problema no sistema
 title: ''
