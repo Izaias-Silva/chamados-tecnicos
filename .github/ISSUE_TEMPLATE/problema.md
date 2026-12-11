@@ -1,4 +1,12 @@
 ---
+---
+name: Problema
+about: Reportar um problema no sistema
+title: ''
+labels: ''
+assignees: ''
+---
+
 ## Descrição
 O que está errado, em uma ou duas frases.
 
